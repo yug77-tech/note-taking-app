@@ -1,0 +1,27 @@
+note-taking-app/
+│
+├── src/
+│   └── main/
+│       └── java/
+│           └── com/
+│               └── noteapp/
+│                   ├── model/
+│                   │   └── Note.java              (171 lines) - Note data model
+│                   │
+│                   ├── service/
+│                   │   └── NoteService.java       (232 lines) - Business logic & persistence
+│                   │
+│                   ├── ui/
+│                   │   └── NoteAppGUI.java        (532 lines) - Main GUI application
+│                   │
+│                   └── NoteApp.java               (29 lines)  - Alternative entry point
+│
+├── README.md                                      - Complete project documentation
+├── QUICKSTART.md                                  - Quick start guide
+├── TASK_COMPLETION.md                             - Internship task completion report
+├── run.sh                                         - Linux/Mac run script
+├── run.bat                                        - Windows run script
+└── notes_data.ser                                 - Auto-generated data file (after first use)
+
+Total: 4 Java classes, ~1000 lines of code
+Architecture: MVC Pattern with Three-Tier Architecture
