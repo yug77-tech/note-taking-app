@@ -204,6 +204,3 @@ This project is created for educational purposes as part of a Java Developer Int
 
 ---
 
-**Developed with ❤️ for Java Developer Internship Task**
-
-For questions or improvements, feel free to extend and customize this application!
